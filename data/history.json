@@ -6084,7 +6084,7 @@
     "type": null,
     "cause": "évaluation mécanique (collecte automatique) — attribution corrigeable/irréductible à faire par la routine"
    },
-   "note": "Collecte automatique (GitHub Actions) — source yfinance.",
+   "note": "Collecte automatique (GitHub Actions) — source yfinance. ⚠ divergence collecteur : clôture officielle yfinance 8376.65 vs 8328.59 enregistrée (>0,1 %) — à arbitrer.",
    "contexte": {
     "vix": {
      "niveau": 19.1,
@@ -6109,6 +6109,16 @@
     "hangseng": {
      "niveau": 22663.35,
      "var_pct": -0.6,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "sp500": {
+     "niveau": 7397.63,
+     "var_pct": -0.09,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "nasdaq": {
+     "niveau": 24600.54,
+     "var_pct": -0.8,
      "note": "clôture officielle (yfinance, collecte automatique)"
     }
    },
