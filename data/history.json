@@ -1,7 +1,7 @@
 {
  "indice": "CAC 40 (PX1)",
  "routine": "CAC40_J+1",
- "derniere_maj": "2026-12-03",
+ "derniere_maj": "2026-12-04",
  "suivi_noyau": [
   "^FCHI",
   "^GSPC",
@@ -6209,7 +6209,7 @@
     "type": null,
     "cause": "évaluation mécanique (collecte automatique) — attribution corrigeable/irréductible à faire par la routine"
    },
-   "note": "Collecte automatique (GitHub Actions) — source yfinance.",
+   "note": "Collecte automatique (GitHub Actions) — source yfinance. ⚠ divergence collecteur : clôture officielle yfinance 8347.4 vs 8373.54 enregistrée (>0,1 %) — à arbitrer.",
    "contexte": {
     "vix": {
      "niveau": 20.78,
@@ -6235,9 +6235,20 @@
      "niveau": 22272.52,
      "var_pct": -1.17,
      "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "sp500": {
+     "niveau": 7297.07,
+     "var_pct": -1.47,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "nasdaq": {
+     "niveau": 24186.78,
+     "var_pct": -2.37,
+     "note": "clôture officielle (yfinance, collecte automatique)"
     }
    },
-   "ouverture": 8376.52
+   "ouverture": 8376.52,
+   "volume": 55866900
   }
  ],
  "prevision_active": {
