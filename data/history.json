@@ -6573,7 +6573,7 @@
    "intra_pct": -0.35,
    "prevision": null,
    "verdict": null,
-   "note": "Collecte automatique (GitHub Actions) — source yfinance.",
+   "note": "Collecte automatique (GitHub Actions) — source yfinance. ⚠ divergence collecteur : clôture officielle yfinance 8156.6 vs 8168.98 enregistrée (>0,1 %) — à arbitrer.",
    "contexte": {
     "vix": {
      "niveau": 23.72,
@@ -6598,6 +6598,16 @@
     "hangseng": {
      "niveau": 22126.36,
      "var_pct": -0.92,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "sp500": {
+     "niveau": 6982.76,
+     "var_pct": -0.03,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "nasdaq": {
+     "niveau": 23411.03,
+     "var_pct": 0.44,
      "note": "clôture officielle (yfinance, collecte automatique)"
     }
    },
