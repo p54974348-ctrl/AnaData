@@ -1,7 +1,7 @@
 {
  "indice": "CAC 40 (PX1)",
  "routine": "CAC40_J+1",
- "derniere_maj": "2026-12-11",
+ "derniere_maj": "2026-12-15",
  "suivi_noyau": [
   "^FCHI",
   "^GSPC",
@@ -6564,20 +6564,58 @@
    },
    "ouverture": 8135.63,
    "volume": 70566400
+  },
+  {
+   "date": "2026-12-15",
+   "cloture": 8168.98,
+   "rendement_pct": -0.57,
+   "gap_pct": -0.22,
+   "intra_pct": -0.35,
+   "prevision": null,
+   "verdict": null,
+   "note": "Collecte automatique (GitHub Actions) — source yfinance.",
+   "contexte": {
+    "vix": {
+     "niveau": 23.72,
+     "var_pct": -3.62,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "dax": {
+     "niveau": 25197.77,
+     "var_pct": -0.63,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "stoxx50": {
+     "niveau": 6031.27,
+     "var_pct": -0.72,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "nikkei": {
+     "niveau": 58198.21,
+     "var_pct": -0.83,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "hangseng": {
+     "niveau": 22126.36,
+     "var_pct": -0.92,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    }
+   },
+   "ouverture": 8198.01
   }
  ],
  "prevision_active": {
-  "seance_cible": "2026-12-14",
+  "seance_cible": "2026-12-16",
   "direction": "baisse",
   "probabilite": 0.54,
   "intervalle_80pct": [
-   -2.3,
-   2.3
+   -1.8,
+   1.8
   ],
   "hypotheses": [
-   "H1 (mécanique, persistance/L7) : rendement du jour -1.52 % → direction « baisse »",
+   "H1 (mécanique, persistance/L7) : rendement du jour -0.57 % → direction « baisse »",
    "H2 (L5) : agenda et binaires du lendemain non analysables sans IA → probabilité plafonnée à 0.54",
-   "H3 (σ20/VIX) : σ des 20 derniers rendements × 1,28, élargi ×1.8 (VIX 25.99) → ±2.3 %"
+   "H3 (σ20/VIX) : σ des 20 derniers rendements × 1,28, élargi ×1.4 (VIX 23.72) → ±1.8 %"
   ],
   "source": "mécanique (collecteur automatique) — modèle de secours codifié par la routine IA ; remplacée par la prévision IA si la routine tourne"
  },
