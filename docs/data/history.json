@@ -1,7 +1,7 @@
 {
  "indice": "CAC 40 (PX1)",
  "routine": "CAC40_J+1",
- "derniere_maj": "2026-12-16",
+ "derniere_maj": "2026-12-18",
  "suivi_noyau": [
   "^FCHI",
   "^GSPC",
@@ -6777,34 +6777,86 @@
     }
    },
    "ouverture": 8049.88
+  },
+  {
+   "date": "2026-12-18",
+   "cloture": 8154.31,
+   "rendement_pct": 0.99,
+   "gap_pct": -0.03,
+   "intra_pct": 1.02,
+   "prevision": {
+    "direction": "hausse",
+    "probabilite": 0.55,
+    "intervalle_80pct": [
+     -1.8,
+     1.8
+    ],
+    "source": "mécanique (collecteur automatique) — modèle de secours codifié par la routine IA ; remplacée par la prévision IA si la routine tourne"
+   },
+   "verdict": {
+    "direction_ok": true,
+    "dans_intervalle": true,
+    "erreur_pct": 0.99,
+    "type": null,
+    "cause": "évaluation mécanique (collecte automatique) — attribution corrigeable/irréductible à faire par la routine"
+   },
+   "note": "Collecte automatique (GitHub Actions) — source yfinance.",
+   "contexte": {
+    "sp500": {
+     "niveau": 7297.18,
+     "var_pct": 1.4,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "vix": {
+     "niveau": 17.45,
+     "var_pct": -14.38,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "nasdaq": {
+     "niveau": 24814.62,
+     "var_pct": 1.62,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "dax": {
+     "niveau": 25464.88,
+     "var_pct": 1.15,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "stoxx50": {
+     "niveau": 6120.59,
+     "var_pct": 1.15,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    }
+   },
+   "ouverture": 8072.31
   }
  ],
  "prevision_active": {
-  "seance_cible": "2026-12-18",
+  "seance_cible": "2026-12-21",
   "direction": "hausse",
   "probabilite": 0.55,
   "intervalle_80pct": [
-   -1.8,
-   1.8
+   -1.5,
+   1.5
   ],
   "hypotheses": [
-   "H1 (mécanique, persistance/L7) : rendement du jour +0.77 %, S&P 500 +3.09 % → direction « hausse »",
+   "H1 (mécanique, persistance/L7) : rendement du jour +0.99 %, S&P 500 +1.40 % → direction « hausse »",
    "H2 (L5) : agenda et binaires du lendemain non analysables sans IA → probabilité plafonnée à 0.55",
-   "H3 (σ20/VIX) : σ des 20 derniers rendements × 1,28, élargi ×1.4 (VIX 20.17) → ±1.8 %"
+   "H3 (σ20/VIX) : σ des 20 derniers rendements × 1,28, élargi ×1.25 (VIX 17.45) → ±1.5 %"
   ],
   "source": "mécanique (collecteur automatique) — modèle de secours codifié par la routine IA ; remplacée par la prévision IA si la routine tourne"
  },
  "metriques": {
-  "n": 97,
-  "hit_rate": 0.505,
-  "mae_pct": 0.64,
+  "n": 98,
+  "hit_rate": 0.51,
+  "mae_pct": 0.65,
   "mae_naif_pct": 0.64,
-  "couverture_intervalle": 0.907,
-  "brier": 0.2515,
+  "couverture_intervalle": 0.908,
+  "brier": 0.251,
   "note_convention": "prévision ponctuelle = milieu de l'intervalle 80 % pour le calcul de la MAE (garde-fou d'amplitude, pas une mesure directionnelle)",
   "benchmarks": {
-   "hit_rate_persistance": 0.515,
-   "hit_rate_toujours_hausse": 0.505,
+   "hit_rate_persistance": 0.52,
+   "hit_rate_toujours_hausse": 0.51,
    "note": "persistance = prédire le signe de la veille (implémentable ex ante) ; toujours-hausse = référence de régime (ex post). Mis à jour le 14/08 sur les 18 prévisions évaluées (persistance 13/18, toujours-hausse 12/18 — la persistance repasse devant avec la série baissière). Le modèle n'a de valeur directionnelle démontrée que s'il bat durablement la persistance."
   }
  },
@@ -7681,6 +7733,15 @@
    "mae_naif_pct": 0.64,
    "couverture": 0.907,
    "brier": 0.2515
+  },
+  {
+   "date": "2026-12-18",
+   "n": 98,
+   "hit_rate": 0.51,
+   "mae_pct": 0.65,
+   "mae_naif_pct": 0.64,
+   "couverture": 0.908,
+   "brier": 0.251
   }
  ],
  "lecons": [
