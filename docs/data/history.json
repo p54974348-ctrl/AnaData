@@ -1,7 +1,7 @@
 {
  "indice": "CAC 40 (PX1)",
  "routine": "CAC40_J+1",
- "derniere_maj": "2026-12-18",
+ "derniere_maj": "2026-12-21",
  "suivi_noyau": [
   "^FCHI",
   "^GSPC",
@@ -6851,34 +6851,97 @@
    },
    "ouverture": 8072.31,
    "volume": 143186900
+  },
+  {
+   "date": "2026-12-21",
+   "cloture": 8221.56,
+   "rendement_pct": 0.82,
+   "gap_pct": 0.22,
+   "intra_pct": 0.6,
+   "prevision": {
+    "direction": "hausse",
+    "probabilite": 0.55,
+    "intervalle_80pct": [
+     -1.5,
+     1.5
+    ],
+    "source": "mécanique (collecteur automatique) — modèle de secours codifié par la routine IA ; remplacée par la prévision IA si la routine tourne"
+   },
+   "verdict": {
+    "direction_ok": true,
+    "dans_intervalle": true,
+    "erreur_pct": 0.82,
+    "type": null,
+    "cause": "évaluation mécanique (collecte automatique) — attribution corrigeable/irréductible à faire par la routine"
+   },
+   "note": "Collecte automatique (GitHub Actions) — source yfinance.",
+   "contexte": {
+    "sp500": {
+     "niveau": 7349.16,
+     "var_pct": 0.66,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "vix": {
+     "niveau": 17.0,
+     "var_pct": -2.24,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "nasdaq": {
+     "niveau": 25017.28,
+     "var_pct": 0.52,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "dax": {
+     "niveau": 25786.97,
+     "var_pct": 1.26,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "stoxx50": {
+     "niveau": 6160.26,
+     "var_pct": 0.65,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "nikkei": {
+     "niveau": 61438.76,
+     "var_pct": 1.58,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "hangseng": {
+     "niveau": 22214.8,
+     "var_pct": 0.95,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    }
+   },
+   "ouverture": 8172.6,
+   "volume": 56326100
   }
  ],
  "prevision_active": {
-  "seance_cible": "2026-12-21",
+  "seance_cible": "2026-12-22",
   "direction": "hausse",
   "probabilite": 0.55,
   "intervalle_80pct": [
-   -1.5,
-   1.5
+   -1.4,
+   1.4
   ],
   "hypotheses": [
-   "H1 (mécanique, persistance/L7) : rendement du jour +0.99 %, S&P 500 +1.40 % → direction « hausse »",
+   "H1 (mécanique, persistance/L7) : rendement du jour +0.82 %, S&P 500 +0.66 % → direction « hausse »",
    "H2 (L5) : agenda et binaires du lendemain non analysables sans IA → probabilité plafonnée à 0.55",
-   "H3 (σ20/VIX) : σ des 20 derniers rendements × 1,28, élargi ×1.25 (VIX 17.45) → ±1.5 %"
+   "H3 (σ20/VIX) : σ des 20 derniers rendements × 1,28, élargi ×1.25 (VIX 17.0) → ±1.4 %"
   ],
   "source": "mécanique (collecteur automatique) — modèle de secours codifié par la routine IA ; remplacée par la prévision IA si la routine tourne"
  },
  "metriques": {
-  "n": 98,
-  "hit_rate": 0.51,
+  "n": 99,
+  "hit_rate": 0.515,
   "mae_pct": 0.65,
   "mae_naif_pct": 0.64,
-  "couverture_intervalle": 0.908,
-  "brier": 0.251,
+  "couverture_intervalle": 0.909,
+  "brier": 0.2505,
   "note_convention": "prévision ponctuelle = milieu de l'intervalle 80 % pour le calcul de la MAE (garde-fou d'amplitude, pas une mesure directionnelle)",
   "benchmarks": {
-   "hit_rate_persistance": 0.52,
-   "hit_rate_toujours_hausse": 0.51,
+   "hit_rate_persistance": 0.525,
+   "hit_rate_toujours_hausse": 0.515,
    "note": "persistance = prédire le signe de la veille (implémentable ex ante) ; toujours-hausse = référence de régime (ex post). Mis à jour le 14/08 sur les 18 prévisions évaluées (persistance 13/18, toujours-hausse 12/18 — la persistance repasse devant avec la série baissière). Le modèle n'a de valeur directionnelle démontrée que s'il bat durablement la persistance."
   }
  },
@@ -7764,6 +7827,15 @@
    "mae_naif_pct": 0.64,
    "couverture": 0.908,
    "brier": 0.251
+  },
+  {
+   "date": "2026-12-21",
+   "n": 99,
+   "hit_rate": 0.515,
+   "mae_pct": 0.65,
+   "mae_naif_pct": 0.64,
+   "couverture": 0.909,
+   "brier": 0.2505
   }
  ],
  "lecons": [
