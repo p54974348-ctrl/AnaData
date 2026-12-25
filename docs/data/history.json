@@ -1,7 +1,7 @@
 {
  "indice": "CAC 40 (PX1)",
  "routine": "CAC40_J+1",
- "derniere_maj": "2026-12-23",
+ "derniere_maj": "2026-12-24",
  "suivi_noyau": [
   "^FCHI",
   "^GSPC",
@@ -7084,9 +7084,20 @@
      "niveau": 6257.19,
      "var_pct": 0.25,
      "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "nikkei": {
+     "niveau": 60615.39,
+     "var_pct": 0.7,
+     "note": "clôture officielle (yfinance, collecte automatique)"
+    },
+    "hangseng": {
+     "niveau": 22697.41,
+     "var_pct": 0.46,
+     "note": "clôture officielle (yfinance, collecte automatique)"
     }
    },
-   "ouverture": 8372.43
+   "ouverture": 8372.43,
+   "volume": 12792800
   }
  ],
  "prevision_active": {
